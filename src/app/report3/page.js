@@ -15,8 +15,7 @@ import FormControl from '@mui/material/FormControl';
 import InputLabel from '@mui/material/InputLabel';
 
 
-// ##  العودة لتعريف الأعمدة الأصلي الذي تريده ##
-// تأكد أن الـ API يرسل البيانات بنفس أسماء الـ field هذه
+
 const columns = [
     { field: 'first_name_student', headerName: 'First Name (Student)', width: 180 },
     { field: 'last_name_student', headerName: 'Last Name (Student)', width: 180 },
@@ -24,7 +23,6 @@ const columns = [
     { field: 'last_name_teacher', headerName: 'Last Name (Teacher)', width: 180 },
 ];
 
-// قائمة الترتيب
 const sortOptions = [
     { value: 't.first_name', label: 'Teacher First Name' },
     { value: 't.last_name', label: 'Teacher Last Name' },

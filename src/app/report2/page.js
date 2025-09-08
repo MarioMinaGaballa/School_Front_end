@@ -55,7 +55,6 @@ export default function Report2Page() {
             headers: {
               "Content-Type": "application/json",
             },
-            // 3. Add the body with the student's ID
             body: JSON.stringify({ id: studentId }),
           }
         );
