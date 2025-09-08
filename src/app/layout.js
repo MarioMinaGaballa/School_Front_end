@@ -1,5 +1,5 @@
 import './globals.css';
-import LayoutManager from '../components/Layout';
+import LayoutManager from '../components/layout';
 
 export const metadata = {
   title: 'Dashboard',
